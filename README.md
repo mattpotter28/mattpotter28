@@ -2,9 +2,9 @@
 
 Senior Software Engineer based in Austin, TX.
 
-I build backend systems that handle money. Reconciliation pipelines, settlement infrastructure, payment processing at scale.
+Professionally, I build backend systems that handle money. Reconciliation pipelines, settlement infrastructure, payment processing at scale.
 
-I got my start building websites for a restaurant chain, which is a long way from reconciling millions of transactions a day. Staying curious got me here.
+However, in my free time, I like developing clever and intuitive solutions to problems that I face every day.
 
 ## What I Work With
 
@@ -46,7 +46,7 @@ AWS CDK infrastructure for a movie club scheduling app
 
 ## Outside of Work
 
-Film is a big one — I track everything on Letterboxd and have been a Blank Check listener for years. I play a few instruments and collect vinyl. I game on PC, Steam Deck, and spend too much time on emulation. I travel when I can, and at home I spend most of my time with my wife and our cats.
+Film is a big one - you can likely find me at my local Alamo Drafthouse. I play a few instruments and collect vinyl. I game on PC and PlayStation mostly, but I do have a deep love for retro consoles and emulation. I travel when I can, and at home I spend most of my time with my wife and our cats.
 
 ## Contact
 
