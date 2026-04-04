@@ -44,6 +44,9 @@ Interactive CLI tool for following YouTube coding tutorials with AI assistance
 🎬 **[movie-club-queue-cdk](https://github.com/mattpotter28/movie-club-queue-cdk)**
 AWS CDK infrastructure for a movie club scheduling app
 
+🕹️ **[romulus](https://github.com/mattpotter28/romulus)**
+Rust CLI that identifies and organizes ROM collections for EmulationStation using No-Intro DAT databases
+
 ## Outside of Work
 
 Film is a big one - you can likely find me at my local Alamo Drafthouse. I play a few instruments and collect vinyl. I game on PC and PlayStation mostly, but I do have a deep love for retro consoles and emulation. I travel when I can, and at home I spend most of my time with my wife and our cats.
